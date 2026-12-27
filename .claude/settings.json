@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "fz": {
+      "source": {
+        "source": "github",
+        "repo": "Fullchee/skills"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "fz@fz": true
+  }
+}
